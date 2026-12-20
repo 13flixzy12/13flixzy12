@@ -230,7 +230,7 @@ def project_card(d):
     links = " \u00b7 ".join(x for x in (p["url"].replace("https://", ""), (p.get("homepageUrl") or "").replace("https://", "").rstrip("/")) if x)
     body = (f'<svg x="32" y="{ly:.1f}" width="{lw}" height="{lh:.1f}" viewBox="{vx:g} {vy:g} {vw:g} {vh:g}" overflow="visible">{inner}</svg>'
             f'<text class="in" x="{tx}" y="{STRIP + 42}" font-family="{SANS}" font-size="17" font-weight="600" fill="#F6E8F0">{esc(p["description"] or PROJECT)}</text>'
-            f'<text class="in" style="animation-delay:120ms" x="{tx}" y="{STRIP + 62}" font-family="{SANS}" font-size="14" fill="#C3A2BC">Runs your own Xbox Series game dump on Windows, with software ray tracing.</text>'
+            f'<text class="in" style="animation-delay:120ms" x="{tx}" y="{STRIP + 62}" font-family="{SANS}" font-size="14" fill="#C3A2BC">Runs your own Xbox Series game dump on Windows, with software and hardware ray tracing.</text>'
             + "".join(chips) +
             f'<text class="in" style="animation-delay:600ms" x="{tx}" y="{h - 22}" font-family="{MONO}" font-size="12" fill="#B08AA8">{esc(links)}</text>')
     return card(w, h, "Main project", f"updated {d['date']}", body, f"{PROJECT}: {p['description']}")

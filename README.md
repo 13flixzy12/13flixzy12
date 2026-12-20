@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/13flixzy12/Scarlett16"><img src="https://raw.githubusercontent.com/13flixzy12/13flixzy12/output/scarlett16.svg" alt="Scarlett16: Xbox Series compatibility layer for Windows, tuned for GTX 16 cards" width="99%"></a>
+  <a href="https://github.com/13flixzy12/Scarlett16"><img src="https://raw.githubusercontent.com/13flixzy12/13flixzy12/output/scarlett16.svg" alt="Scarlett16: Xbox Series compatibility layer for Windows, tuned for GTX 16 cards, with software and hardware ray tracing" width="99%"></a>
 </p>
 
 <p align="center">
