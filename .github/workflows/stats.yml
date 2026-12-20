@@ -1,0 +1,39 @@
+name: Stat cards
+
+# Draws the profile's stat cards (stats/cards.py) and keeps them on the "output" branch as one commit,
+# so main's history stays clean. Commits on a non-default branch do not count as contributions.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["stats/**", "assets/scarlett16-logo.svg", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stat-cards
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Draw the cards
+        run: python3 stats/cards.py out
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+      - name: Publish them on the output branch
+        working-directory: out
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b output
+          git config user.name "13flixzy12"
+          git config user.email "77247335+13flixzy12@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update stat cards"
+          git push -q -f "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
