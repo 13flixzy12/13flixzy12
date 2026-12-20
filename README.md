@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=13flixzy12&label=Profile%20views&color=F01F5A&style=for-the-badge" alt="Profile views">
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/13flixzy12/13flixzy12/output/stats.svg" alt="GitHub stats of 13flixzy12" width="49%">
   <img src="https://raw.githubusercontent.com/13flixzy12/13flixzy12/output/languages.svg" alt="Most used languages" width="49%">
 </p>
